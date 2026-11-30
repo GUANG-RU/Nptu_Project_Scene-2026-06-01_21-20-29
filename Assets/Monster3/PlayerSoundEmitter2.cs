@@ -269,7 +269,7 @@ public class PlayerSoundEmitter2 : MonoBehaviour
     // ============================
     // Debug HUD
     // ============================
-
+/*
     void OnGUI()
     {
         if (Keyboard.current == null)
@@ -397,7 +397,7 @@ public class PlayerSoundEmitter2 : MonoBehaviour
 
         GUI.color = Color.white;
     }
-
+*/
 #endif
 
     void OnDrawGizmosSelected()

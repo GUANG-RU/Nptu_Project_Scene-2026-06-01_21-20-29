@@ -34475,10 +34475,10 @@ MonoBehaviour:
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
   saveAcrossSessions: 0
-  requireFacingTarget: 1
+  requireFacingTarget: 0
   targetToLookAt: {fileID: 930839923}
   maxFacingAngle: 40
-  enableFreeze: 1
+  enableFreeze: 0
   targetMonsters:
   - {fileID: 277760077}
   startMonsterAIOnComplete: 1
@@ -46389,7 +46389,7 @@ MonoBehaviour:
   requireFacingTarget: 1
   targetToLookAt: {fileID: 874092575}
   maxFacingAngle: 40
-  enableFreeze: 1
+  enableFreeze: 0
   targetMonsters: []
   startMonsterAIOnComplete: 1
   partnerTrigger: {fileID: 0}
@@ -48023,10 +48023,10 @@ MonoBehaviour:
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
   saveAcrossSessions: 0
-  requireFacingTarget: 1
+  requireFacingTarget: 0
   targetToLookAt: {fileID: 1338919963}
   maxFacingAngle: 40
-  enableFreeze: 1
+  enableFreeze: 0
   targetMonsters:
   - {fileID: 408683573}
   startMonsterAIOnComplete: 1
@@ -56164,10 +56164,10 @@ MonoBehaviour:
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
   saveAcrossSessions: 0
-  requireFacingTarget: 1
+  requireFacingTarget: 0
   targetToLookAt: {fileID: 501650860}
   maxFacingAngle: 40
-  enableFreeze: 1
+  enableFreeze: 0
   targetMonsters:
   - {fileID: 1563263870}
   startMonsterAIOnComplete: 1
@@ -57783,7 +57783,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!20 &1603449496
 Camera:
   m_ObjectHideFlags: 0
@@ -61768,10 +61768,10 @@ MonoBehaviour:
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
   saveAcrossSessions: 0
-  requireFacingTarget: 1
+  requireFacingTarget: 0
   targetToLookAt: {fileID: 1031198539}
   maxFacingAngle: 40
-  enableFreeze: 1
+  enableFreeze: 0
   targetMonsters:
   - {fileID: 1715330692}
   startMonsterAIOnComplete: 1
@@ -67100,7 +67100,7 @@ MonoBehaviour:
   requireFacingTarget: 1
   targetToLookAt: {fileID: 1852813570}
   maxFacingAngle: 40
-  enableFreeze: 1
+  enableFreeze: 0
   targetMonsters: []
   startMonsterAIOnComplete: 1
   partnerTrigger: {fileID: 0}
@@ -67354,7 +67354,7 @@ MonoBehaviour:
   requireFacingTarget: 1
   targetToLookAt: {fileID: 734981636}
   maxFacingAngle: 40
-  enableFreeze: 1
+  enableFreeze: 0
   targetMonsters: []
   startMonsterAIOnComplete: 1
   partnerTrigger: {fileID: 0}

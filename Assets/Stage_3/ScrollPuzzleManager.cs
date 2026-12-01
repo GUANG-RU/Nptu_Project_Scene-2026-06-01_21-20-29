@@ -7,7 +7,7 @@ using UnityEngine;
 ///
 /// 功能：
 ///   - 持有多道謎題定義（Inspector 設定）
-///   - 玩家靠近捲軸按 F 開啟 UI
+///   - 玩家靠近捲軸按 E 開啟 UI
 ///   - 隨機抽選謎題
 ///   - 通關後：播爆炸特效、Disable 牆壁物件、呼叫可選事件
 ///
@@ -24,8 +24,8 @@ public class ScrollPuzzleManager : MonoBehaviour
 
     [Header("捲軸互動")]
     [SerializeField] private float    interactRadius = 2.0f;
-    [SerializeField] private KeyCode  interactKey    = KeyCode.F;
-    [SerializeField] private GameObject interactPrompt;  // 可選：「按 F 查看捲軸」提示
+    [SerializeField] private KeyCode  interactKey    = KeyCode.E;
+    [SerializeField] private GameObject interactPrompt;  // 可選：「按 E 查看捲軸」提示
 
     [Header("通關後：牆壁")]
     [SerializeField] private GameObject[] wallsToDestroy;    // disable 這些物件

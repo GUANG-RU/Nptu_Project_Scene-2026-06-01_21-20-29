@@ -22426,7 +22426,7 @@ MonoBehaviour:
     - {x: 1, y: 4}
   puzzleUI: {fileID: 1798240755}
   interactRadius: 2
-  interactKey: 102
+  interactKey: 101
   interactPrompt: {fileID: 0}
   wallsToDestroy:
   - {fileID: 1385224950}

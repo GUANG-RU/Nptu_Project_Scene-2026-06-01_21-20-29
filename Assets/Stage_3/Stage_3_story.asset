@@ -23,8 +23,8 @@ MonoBehaviour:
         Where am I?'
       - 'Five doors. All identical.
 
-        Something tells me not all of them
-        lead somewhere good.'
+        Something tells me not all of them lead
+        somewhere good.'
       voiceClips:
       - {fileID: 0}
       - {fileID: 0}
@@ -60,7 +60,7 @@ MonoBehaviour:
       - 'Angle them right, and the correct door will reveal itself.
 
         Let''s
-        try.'
+        try.(Press E to read the scroll)'
       voiceClips:
       - {fileID: 0}
       - {fileID: 0}

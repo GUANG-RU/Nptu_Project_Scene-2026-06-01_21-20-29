@@ -34474,6 +34474,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdaptiveStoryTrigger
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
+  resetWhenEnteringFromOtherScene: 1
   saveAcrossSessions: 0
   requireFacingTarget: 1
   targetToLookAt: {fileID: 930839923}
@@ -40995,6 +40996,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdaptiveStoryTrigger
   puzzleType: Monster1
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
+  resetWhenEnteringFromOtherScene: 1
   saveAcrossSessions: 0
   requireFacingTarget: 1
   targetToLookAt: {fileID: 1098148315}
@@ -43565,6 +43567,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdaptiveStoryTrigger
   puzzleType: LaserPuzzle3D
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
+  resetWhenEnteringFromOtherScene: 1
   saveAcrossSessions: 0
   requireFacingTarget: 1
   targetToLookAt: {fileID: 0}
@@ -46385,6 +46388,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdaptiveStoryTrigger
   puzzleType: Monster1
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
+  resetWhenEnteringFromOtherScene: 1
   saveAcrossSessions: 0
   requireFacingTarget: 1
   targetToLookAt: {fileID: 874092575}
@@ -48022,6 +48026,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdaptiveStoryTrigger
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
+  resetWhenEnteringFromOtherScene: 1
   saveAcrossSessions: 0
   requireFacingTarget: 1
   targetToLookAt: {fileID: 1338919963}
@@ -56163,6 +56168,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdaptiveStoryTrigger
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
+  resetWhenEnteringFromOtherScene: 1
   saveAcrossSessions: 0
   requireFacingTarget: 1
   targetToLookAt: {fileID: 501650860}
@@ -58353,6 +58359,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdaptiveStoryTrigger
   puzzleType: EnterGame2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
+  resetWhenEnteringFromOtherScene: 1
   saveAcrossSessions: 0
   requireFacingTarget: 0
   targetToLookAt: {fileID: 0}
@@ -61767,6 +61774,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdaptiveStoryTrigger
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
+  resetWhenEnteringFromOtherScene: 1
   saveAcrossSessions: 0
   requireFacingTarget: 1
   targetToLookAt: {fileID: 1031198539}
@@ -67096,6 +67104,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdaptiveStoryTrigger
   puzzleType: Monster1
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
+  resetWhenEnteringFromOtherScene: 1
   saveAcrossSessions: 0
   requireFacingTarget: 1
   targetToLookAt: {fileID: 1852813570}
@@ -67350,6 +67359,7 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::AdaptiveStoryTrigger
   puzzleType: Monster1
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
+  resetWhenEnteringFromOtherScene: 1
   saveAcrossSessions: 0
   requireFacingTarget: 1
   targetToLookAt: {fileID: 734981636}

@@ -104,7 +104,8 @@ MonoBehaviour:
       - And it has no eyes... Okay, let's try freezing.
       - It stopped... it must be hunting by sound.
       - Let me get this straight...
-      - So I gotta get close, press E, and use W, A, S, D, to rotate them...
+      - So I gotta get close, press E, and use W,A,S,D to rotate mirrors...all while
+        dodging that thing's attacks.
       - ...all while playing red-light-green-light with a blind monster.
       - Perfect. Just perfect.
       voiceClips:
@@ -115,7 +116,7 @@ MonoBehaviour:
       - {fileID: 8300000, guid: ec95f41f8ce55de48a9bbaa324ac79c9, type: 3}
       - {fileID: 8300000, guid: b0808ddfdb63bc04e936eff4acea4c84, type: 3}
       - {fileID: 8300000, guid: 3777eb9f951affd46b2277777f0fc0a8, type: 3}
-      - {fileID: 8300000, guid: baaae15b5cb22d84e8ecac73e57c2c29, type: 3}
+      - {fileID: 8300000, guid: 6e257745771870241aea8fa50d187f07, type: 3}
       - {fileID: 8300000, guid: f4cf7410620c965408f13d44967292b5, type: 3}
       - {fileID: 8300000, guid: 6317ca1931b83904b874ebddf4b71c6e, type: 3}
   - eventTypeKey: EnterGame2
@@ -127,7 +128,16 @@ MonoBehaviour:
       - Okay... I'll just keep searching for a way out.
       - Hopefully, I can finally get out of this hellish place.
       voiceClips:
-      - {fileID: 8300000, guid: f827d581161c97a4c8ba2b07d3dde887, type: 3}
+      - {fileID: 8300000, guid: db9f9486a86da034f913b487785b1f52, type: 3}
       - {fileID: 8300000, guid: ee195e3c6dfa4c94ba1aeb272441794f, type: 3}
       - {fileID: 8300000, guid: 6860df5b67350b0448e66005d0298e5a, type: 3}
       - {fileID: 8300000, guid: 3dd9046daf4a0a445862d4380a5a4960, type: 3}
+    - stageName: retry
+      messages:
+      - First time? HA... HA...
+      - '...Well, you know the rules, and so do I. '
+      - Never gonna give you up, never gonna let you down~
+      voiceClips:
+      - {fileID: 8300000, guid: ab46c0ae67bb4924488e13abea99cfbd, type: 3}
+      - {fileID: 8300000, guid: daebead52775d184987878728c24d737, type: 3}
+      - {fileID: 8300000, guid: 3cc6dd6fee3e12e4e89f08c3f54abd4f, type: 3}

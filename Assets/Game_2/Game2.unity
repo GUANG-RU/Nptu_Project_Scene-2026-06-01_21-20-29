@@ -34475,7 +34475,7 @@ MonoBehaviour:
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
   saveAcrossSessions: 0
-  requireFacingTarget: 0
+  requireFacingTarget: 1
   targetToLookAt: {fileID: 930839923}
   maxFacingAngle: 40
   enableFreeze: 1
@@ -48023,7 +48023,7 @@ MonoBehaviour:
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
   saveAcrossSessions: 0
-  requireFacingTarget: 0
+  requireFacingTarget: 1
   targetToLookAt: {fileID: 1338919963}
   maxFacingAngle: 40
   enableFreeze: 1
@@ -56164,7 +56164,7 @@ MonoBehaviour:
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
   saveAcrossSessions: 0
-  requireFacingTarget: 0
+  requireFacingTarget: 1
   targetToLookAt: {fileID: 501650860}
   maxFacingAngle: 40
   enableFreeze: 1
@@ -61768,7 +61768,7 @@ MonoBehaviour:
   puzzleType: Monster2
   storyDatabase: {fileID: 11400000, guid: b28ddb3926e3f074bad0325424f92eb0, type: 2}
   saveAcrossSessions: 0
-  requireFacingTarget: 0
+  requireFacingTarget: 1
   targetToLookAt: {fileID: 1031198539}
   maxFacingAngle: 40
   enableFreeze: 1

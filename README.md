@@ -155,3 +155,12 @@
 
 ```bash
 git clone https://github.com/GUANG-RU/Nptu_Project_Scene-2026-06-01_21-20-29.git
+
+## ⬇️ 下載與遊玩（Windows 執行檔）
+
+👉 **[點此前往 Releases 頁面下載最新版遊戲 (.zip)](https://github.com/GUANG-RU/Nptu_Project_Scene-2026-06-01_21-20-29/releases/latest)**
+
+> **遊玩步驟**：
+> 1. 下載最新版本的 `.zip` 壓縮檔。
+> 2. **請務必將整個資料夾完整解壓縮**（請勿直接在壓縮檔內點擊執行）。
+> 3. 進入解壓縮後的資料夾，雙擊 `Nptu_Project_Scene.exe` 即可開始遊戲。

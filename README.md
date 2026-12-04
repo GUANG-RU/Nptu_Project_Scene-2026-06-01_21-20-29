@@ -8,8 +8,8 @@
 
 本專題為**國立屏東大學 電腦科學與人工智慧學系（115 學年度）**之專題研究成果。針對傳統物理光學教學缺乏立體互動、以及部分教育遊戲因額外提示干擾「遊戲心流（GameFlow）」的問題，本專案以 **Unity 6** 開發第一人稱生存恐怖暨物理解謎遊戲，將**反射、折射與色散（分光／混色）**等高中物理光學概念轉化為 2D 與 3D 互動機關，並讓玩家的「手電筒照明」與「移動聲響」同時決定解謎進度與怪物威脅。
 
-<!-- 若有補放圖 4-1 主選單與 GAME OVER 截圖，可取消下方註解 -->
-<!-- ![主選單與失敗介面](docs/images/menu-and-gameover.png) -->
+![主選單與失敗介面](docs/images/menu-and-gameover.png)
+*▲ 遊戲主選單與 GAME OVER 介面（圖 4-1）*
 
 ---
 
@@ -151,11 +151,6 @@
 
 ---
 
-## 🚀 取得專案
-
-```bash
-git clone https://github.com/GUANG-RU/Nptu_Project_Scene-2026-06-01_21-20-29.git
-
 ## ⬇️ 下載與遊玩（Windows 執行檔）
 
 👉 **[點此前往 Releases 頁面下載最新版遊戲 (.zip)](https://github.com/GUANG-RU/Nptu_Project_Scene-2026-06-01_21-20-29/releases/latest)**
@@ -164,3 +159,11 @@ git clone https://github.com/GUANG-RU/Nptu_Project_Scene-2026-06-01_21-20-29.git
 > 1. 下載最新版本的 `.zip` 壓縮檔。
 > 2. **請務必將整個資料夾完整解壓縮**（請勿直接在壓縮檔內點擊執行）。
 > 3. 進入解壓縮後的資料夾，雙擊 `Nptu_Project_Scene.exe` 即可開始遊戲。
+
+---
+
+## 🎬 實機遊玩演示影片
+
+[![點擊觀看《光影迷宮》完整實機影片](docs/images/menu.png)](https://youtu.be/vsVNohFTfI0?si=BfN0Jay99Xn-wTpb)
+
+*▲ 點擊圖片前往 YouTube 觀看完整實機演示（建議開啟音效）*
